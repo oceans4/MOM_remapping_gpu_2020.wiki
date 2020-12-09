@@ -61,6 +61,27 @@ remap_via_sub_cells()
     - PPM_IH4 time taken:    0.358   0.594   1.038 secs
     - PQM_IH4IH3 time taken:    0.659   0.611   1.354 secs
     - PQM_IH6IH5 time taken:    2.767   0.602   3.453 secs
+  - CPU (-acc=multicore) ACC_CPU_CORES=1
+    - PCM time taken:    0.084   0.576   0.744 secs
+    - PLM time taken:    0.209   0.597   0.893 secs
+    - PPM_H4 time taken:    0.300   0.614   1.002 secs
+    - PPM_IH4 time taken:    0.358   0.613   1.059 secs
+    - PQM_IH4IH3 time taken:    0.667   0.635   1.386 secs
+    - PQM_IH6IH5 time taken:    2.823   0.627   3.534 secs
+  - CPU (-acc=multicore) ACC_CPU_CORES=2
+    - PCM time taken:    0.084   0.417   0.585 secs
+    - PLM time taken:    0.208   0.443   0.736 secs
+    - PPM_H4 time taken:    0.295   0.449   0.831 secs
+    - PPM_IH4 time taken:    0.354   0.447   0.887 secs
+    - PQM_IH4IH3 time taken:    0.656   0.473   1.220 secs
+    - PQM_IH6IH5 time taken:    2.779   0.498   3.362 secs
+  - CPU (-acc=multicore) ACC_CPU_CORES=4
+    - PCM time taken:    0.082   0.327   0.491 secs
+    - PLM time taken:    0.208   0.337   0.628 secs
+    - PPM_H4 time taken:    0.291   0.390   0.767 secs
+    - PPM_IH4 time taken:    0.359   0.368   0.812 secs
+    - PQM_IH4IH3 time taken:    0.653   0.403   1.144 secs
+    - PQM_IH6IH5 time taken:    2.782   0.424   3.293 secs
   - GPU
     - k1: 7ms 44reg 54.7%occ (11% of compute)
     - k2: 26ms 46reg 54.9%occ (45% of compute)
